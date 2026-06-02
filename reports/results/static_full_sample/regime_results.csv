@@ -1,0 +1,193 @@
+regime,model,n,RMSE,MAE
+2020 (pandemic shock),Naive persistence,12,0.33793027783128143,0.27076580144466494
+2021–22 (inflation surge),Naive persistence,25,0.3522685098839674,0.24354222999807007
+2023+ (disinflation),Naive persistence,10,0.2601063033599639,0.21882260119969743
+2020 (pandemic shock),AR inflation only | OLS,12,0.29895344689409703,0.21489443501720906
+2021–22 (inflation surge),AR inflation only | OLS,25,0.41100435090525855,0.35348047169205293
+2023+ (disinflation),AR inflation only | OLS,10,0.1989941461412415,0.14263019320363507
+2020 (pandemic shock),AR inflation only | RidgeCV,12,0.3556044640691384,0.26226174334507885
+2021–22 (inflation surge),AR inflation only | RidgeCV,25,0.48246478253969016,0.4174710902623491
+2023+ (disinflation),AR inflation only | RidgeCV,10,0.20483311090558004,0.1509351304306974
+2020 (pandemic shock),AR inflation only | ElasticNetCV,12,0.3747988041895903,0.28185857083570837
+2021–22 (inflation surge),AR inflation only | ElasticNetCV,25,0.5164327424343571,0.44737627965920873
+2023+ (disinflation),AR inflation only | ElasticNetCV,10,0.21052019797732918,0.15216113584587015
+2020 (pandemic shock),AR inflation only | RandomForest,12,0.338664779309417,0.23123918958266051
+2021–22 (inflation surge),AR inflation only | RandomForest,25,0.5190346238761883,0.4489689635402518
+2023+ (disinflation),AR inflation only | RandomForest,10,0.20425587210279395,0.14908771383899827
+2020 (pandemic shock),AR inflation only | GradientBoosting,12,0.26843359135441924,0.19848485792798876
+2021–22 (inflation surge),AR inflation only | GradientBoosting,25,0.4219361690435849,0.34742104898872944
+2023+ (disinflation),AR inflation only | GradientBoosting,10,0.19881358882510278,0.14297447364673144
+2020 (pandemic shock),AR inflation only | XGBoost,12,0.31174256534768213,0.20868659303253492
+2021–22 (inflation surge),AR inflation only | XGBoost,25,0.4922820345740951,0.4241434343618188
+2023+ (disinflation),AR inflation only | XGBoost,10,0.20997434437297322,0.1506958390814269
+2020 (pandemic shock),Simple macro | OLS,12,0.3986236983942782,0.3115490612429878
+2021–22 (inflation surge),Simple macro | OLS,25,0.39980322800076973,0.3356419415466172
+2023+ (disinflation),Simple macro | OLS,10,0.21387905651416111,0.14859378556630543
+2020 (pandemic shock),Simple macro | RidgeCV,12,0.40376859816283056,0.3266825975590568
+2021–22 (inflation surge),Simple macro | RidgeCV,25,0.4515795239056873,0.3883235836723626
+2023+ (disinflation),Simple macro | RidgeCV,10,0.2057171245807272,0.1491668380159647
+2020 (pandemic shock),Simple macro | ElasticNetCV,12,0.3747988041895903,0.28185857083570837
+2021–22 (inflation surge),Simple macro | ElasticNetCV,25,0.5164327424343571,0.44737627965920873
+2023+ (disinflation),Simple macro | ElasticNetCV,10,0.21052019797732918,0.15216113584587015
+2020 (pandemic shock),Simple macro | RandomForest,12,0.3410367506239468,0.2506155537233498
+2021–22 (inflation surge),Simple macro | RandomForest,25,0.47468485858717374,0.4071048351509565
+2023+ (disinflation),Simple macro | RandomForest,10,0.20635872101749295,0.15179289311161076
+2020 (pandemic shock),Simple macro | GradientBoosting,12,0.3529511098430077,0.2476643392788763
+2021–22 (inflation surge),Simple macro | GradientBoosting,25,0.46963881750868613,0.3906259024572117
+2023+ (disinflation),Simple macro | GradientBoosting,10,0.2057945365305396,0.13835375848708203
+2020 (pandemic shock),Simple macro | XGBoost,12,0.3527054439354097,0.25001859079465866
+2021–22 (inflation surge),Simple macro | XGBoost,25,0.4812994535816152,0.409867641077641
+2023+ (disinflation),Simple macro | XGBoost,10,0.2135088850626128,0.16398066648360654
+2020 (pandemic shock),Expanded macro | OLS,12,0.35510031306769435,0.26437428372797833
+2021–22 (inflation surge),Expanded macro | OLS,25,0.3725866481861153,0.31581200501278966
+2023+ (disinflation),Expanded macro | OLS,10,0.19549247718623242,0.15786205458584227
+2020 (pandemic shock),Expanded macro | RidgeCV,12,0.3344121955438618,0.2791777864473705
+2021–22 (inflation surge),Expanded macro | RidgeCV,25,0.41189795169902527,0.35156055015822596
+2023+ (disinflation),Expanded macro | RidgeCV,10,0.18965264714353283,0.14955541655522397
+2020 (pandemic shock),Expanded macro | LassoCV,12,0.3747988041895903,0.28185857083570837
+2021–22 (inflation surge),Expanded macro | LassoCV,25,0.5164327424343571,0.44737627965920873
+2023+ (disinflation),Expanded macro | LassoCV,10,0.21052019797732918,0.15216113584587015
+2020 (pandemic shock),Expanded macro | ElasticNetCV,12,0.33783774542522055,0.2455543929987505
+2021–22 (inflation surge),Expanded macro | ElasticNetCV,25,0.4818897249066261,0.41716135118166364
+2023+ (disinflation),Expanded macro | ElasticNetCV,10,0.20067528510072113,0.1488362033561414
+2020 (pandemic shock),Expanded macro | RandomForest,12,0.3441233661333792,0.2441352400071449
+2021–22 (inflation surge),Expanded macro | RandomForest,25,0.47631242859457484,0.40783343330332
+2023+ (disinflation),Expanded macro | RandomForest,10,0.19276863580990272,0.15074972336048598
+2020 (pandemic shock),Expanded macro | GradientBoosting,12,0.26899303125576485,0.19555481805255223
+2021–22 (inflation surge),Expanded macro | GradientBoosting,25,0.5033708089850889,0.42350748563771284
+2023+ (disinflation),Expanded macro | GradientBoosting,10,0.2088491658302125,0.16041441656124478
+2020 (pandemic shock),Expanded macro | XGBoost,12,0.292216661652198,0.193910359701318
+2021–22 (inflation surge),Expanded macro | XGBoost,25,0.4804498719494696,0.4048988705859934
+2023+ (disinflation),Expanded macro | XGBoost,10,0.22128842096507242,0.18403500800735131
+2020 (pandemic shock),All transformed FRED-MD | RidgeCV,12,0.7440140762606726,0.4497504321622208
+2021–22 (inflation surge),All transformed FRED-MD | RidgeCV,25,0.4778308304182339,0.40808240021828274
+2023+ (disinflation),All transformed FRED-MD | RidgeCV,10,0.15678609287107806,0.13535180763666885
+2020 (pandemic shock),All transformed FRED-MD | LassoCV,12,0.3747988041895903,0.28185857083570837
+2021–22 (inflation surge),All transformed FRED-MD | LassoCV,25,0.5164327424343571,0.44737627965920873
+2023+ (disinflation),All transformed FRED-MD | LassoCV,10,0.21052019797732918,0.15216113584587015
+2020 (pandemic shock),All transformed FRED-MD | ElasticNetCV,12,0.36078628580678707,0.26804952670147736
+2021–22 (inflation surge),All transformed FRED-MD | ElasticNetCV,25,0.5133296132398251,0.4446930346169519
+2023+ (disinflation),All transformed FRED-MD | ElasticNetCV,10,0.2083474918822336,0.15000539681734806
+2020 (pandemic shock),All transformed FRED-MD | RandomForest,12,0.34792345873901076,0.2574479201048328
+2021–22 (inflation surge),All transformed FRED-MD | RandomForest,25,0.5220963868291376,0.4503630716850775
+2023+ (disinflation),All transformed FRED-MD | RandomForest,10,0.18811210771978265,0.14060925633357602
+2020 (pandemic shock),All transformed FRED-MD | GradientBoosting,12,0.3014541657918013,0.20703525253484034
+2021–22 (inflation surge),All transformed FRED-MD | GradientBoosting,25,0.5307081509414545,0.44239716701170323
+2023+ (disinflation),All transformed FRED-MD | GradientBoosting,10,0.16584590492169488,0.12310507764659746
+2020 (pandemic shock),All transformed FRED-MD | XGBoost,12,0.3040328037835922,0.22350158554039692
+2021–22 (inflation surge),All transformed FRED-MD | XGBoost,25,0.5279702028938834,0.44840829964141177
+2023+ (disinflation),All transformed FRED-MD | XGBoost,10,0.18408854784889067,0.1403627634049805
+2020 (pandemic shock),Expanded macro + GT categories | OLS,12,0.4786073600519893,0.3690488715662652
+2021–22 (inflation surge),Expanded macro + GT categories | OLS,25,0.7566513743943327,0.7059800585188163
+2023+ (disinflation),Expanded macro + GT categories | OLS,10,0.2952241288884751,0.2291434123278629
+2020 (pandemic shock),Expanded macro + GT categories | RidgeCV,12,0.4053632037240585,0.27657164079912205
+2021–22 (inflation surge),Expanded macro + GT categories | RidgeCV,25,0.4717403802372008,0.40338698296557013
+2023+ (disinflation),Expanded macro + GT categories | RidgeCV,10,0.1859640774386373,0.14547085245799365
+2020 (pandemic shock),Expanded macro + GT categories | LassoCV,12,0.3747988041895903,0.28185857083570837
+2021–22 (inflation surge),Expanded macro + GT categories | LassoCV,25,0.5164327424343571,0.44737627965920873
+2023+ (disinflation),Expanded macro + GT categories | LassoCV,10,0.21052019797732918,0.15216113584587015
+2020 (pandemic shock),Expanded macro + GT categories | ElasticNetCV,12,0.3385268978553935,0.24609530504442664
+2021–22 (inflation surge),Expanded macro + GT categories | ElasticNetCV,25,0.48175396978554075,0.41664083372629007
+2023+ (disinflation),Expanded macro + GT categories | ElasticNetCV,10,0.19820688957196586,0.14701988134321758
+2020 (pandemic shock),Expanded macro + GT categories | RandomForest,12,0.34940761034840845,0.26070253234967405
+2021–22 (inflation surge),Expanded macro + GT categories | RandomForest,25,0.522167530490251,0.4549901250958863
+2023+ (disinflation),Expanded macro + GT categories | RandomForest,10,0.2153881677422798,0.15197794598963538
+2020 (pandemic shock),Expanded macro + GT categories | GradientBoosting,12,0.3219765363378466,0.21626044166967473
+2021–22 (inflation surge),Expanded macro + GT categories | GradientBoosting,25,0.5271663009186203,0.45560123701837213
+2023+ (disinflation),Expanded macro + GT categories | GradientBoosting,10,0.2170240938343067,0.16084176663965527
+2020 (pandemic shock),Expanded macro + GT categories | XGBoost,12,0.3058486021166822,0.20814701451488885
+2021–22 (inflation surge),Expanded macro + GT categories | XGBoost,25,0.5564473979570324,0.48417408953766156
+2023+ (disinflation),Expanded macro + GT categories | XGBoost,10,0.23604266986730285,0.16396327228298802
+2020 (pandemic shock),Expanded macro + GT PCA | OLS,12,0.4041683340301983,0.33523869220460045
+2021–22 (inflation surge),Expanded macro + GT PCA | OLS,25,0.504550071929892,0.42426946485424066
+2023+ (disinflation),Expanded macro + GT PCA | OLS,10,0.22998100179361555,0.18699048411711397
+2020 (pandemic shock),Expanded macro + GT PCA | RidgeCV,12,0.3453161723558945,0.27006177683041194
+2021–22 (inflation surge),Expanded macro + GT PCA | RidgeCV,25,0.4615391719260546,0.39899435774567515
+2023+ (disinflation),Expanded macro + GT PCA | RidgeCV,10,0.19317233291241698,0.14983778180939505
+2020 (pandemic shock),Expanded macro + GT PCA | LassoCV,12,0.347111684340015,0.25525863833751905
+2021–22 (inflation surge),Expanded macro + GT PCA | LassoCV,25,0.4894792755529104,0.4239266970860563
+2023+ (disinflation),Expanded macro + GT PCA | LassoCV,10,0.20283922197323048,0.1497008424828419
+2020 (pandemic shock),Expanded macro + GT PCA | ElasticNetCV,12,0.3747988041895903,0.28185857083570837
+2021–22 (inflation surge),Expanded macro + GT PCA | ElasticNetCV,25,0.5164327424343571,0.44737627965920873
+2023+ (disinflation),Expanded macro + GT PCA | ElasticNetCV,10,0.21052019797732918,0.15216113584587015
+2020 (pandemic shock),Expanded macro + GT PCA | RandomForest,12,0.35677339855833545,0.2576677392819467
+2021–22 (inflation surge),Expanded macro + GT PCA | RandomForest,25,0.5038805765761357,0.43309926664848325
+2023+ (disinflation),Expanded macro + GT PCA | RandomForest,10,0.21175821293868038,0.1578676085927771
+2020 (pandemic shock),Expanded macro + GT PCA | GradientBoosting,12,0.32133181134246225,0.21225973101386827
+2021–22 (inflation surge),Expanded macro + GT PCA | GradientBoosting,25,0.5073830217253578,0.43017953837737644
+2023+ (disinflation),Expanded macro + GT PCA | GradientBoosting,10,0.20497772962234223,0.1490456999076475
+2020 (pandemic shock),Expanded macro + GT PCA | XGBoost,12,0.3193038273644661,0.21354732728914025
+2021–22 (inflation surge),Expanded macro + GT PCA | XGBoost,25,0.5161270881568806,0.43917424994866183
+2023+ (disinflation),Expanded macro + GT PCA | XGBoost,10,0.22578487736313654,0.17206148704820592
+2020 (pandemic shock),Expanded macro + GT keywords | RidgeCV,12,0.38366695780423665,0.28283859209381046
+2021–22 (inflation surge),Expanded macro + GT keywords | RidgeCV,25,0.4901746217291541,0.42038580198661707
+2023+ (disinflation),Expanded macro + GT keywords | RidgeCV,10,0.18453051853788988,0.15163349072873075
+2020 (pandemic shock),Expanded macro + GT keywords | LassoCV,12,0.3747988041895903,0.28185857083570837
+2021–22 (inflation surge),Expanded macro + GT keywords | LassoCV,25,0.5164327424343571,0.44737627965920873
+2023+ (disinflation),Expanded macro + GT keywords | LassoCV,10,0.21052019797732918,0.15216113584587015
+2020 (pandemic shock),Expanded macro + GT keywords | ElasticNetCV,12,0.3747988041895903,0.28185857083570837
+2021–22 (inflation surge),Expanded macro + GT keywords | ElasticNetCV,25,0.5164327424343571,0.44737627965920873
+2023+ (disinflation),Expanded macro + GT keywords | ElasticNetCV,10,0.21052019797732918,0.15216113584587015
+2020 (pandemic shock),Expanded macro + GT keywords | RandomForest,12,0.3502843856118731,0.2586873443447298
+2021–22 (inflation surge),Expanded macro + GT keywords | RandomForest,25,0.5035055131846383,0.4348269999438417
+2023+ (disinflation),Expanded macro + GT keywords | RandomForest,10,0.20396666762886012,0.1463744709432451
+2020 (pandemic shock),Expanded macro + GT keywords | GradientBoosting,12,0.2999427069773088,0.2218289953995778
+2021–22 (inflation surge),Expanded macro + GT keywords | GradientBoosting,25,0.5150772502106944,0.4272033702758815
+2023+ (disinflation),Expanded macro + GT keywords | GradientBoosting,10,0.238682442911583,0.17661363652279644
+2020 (pandemic shock),Expanded macro + GT keywords | XGBoost,12,0.3064880423731277,0.2292843690223103
+2021–22 (inflation surge),Expanded macro + GT keywords | XGBoost,25,0.5514551657062982,0.47207595056694873
+2023+ (disinflation),Expanded macro + GT keywords | XGBoost,10,0.26148289936371205,0.20072164122152003
+2020 (pandemic shock),All FRED-MD + GT categories | RidgeCV,12,0.6660512721974055,0.40880995942305276
+2021–22 (inflation surge),All FRED-MD + GT categories | RidgeCV,25,0.476357212896944,0.4068840608593194
+2023+ (disinflation),All FRED-MD + GT categories | RidgeCV,10,0.1596832727279555,0.13677323404804814
+2020 (pandemic shock),All FRED-MD + GT categories | LassoCV,12,0.3747988041895903,0.28185857083570837
+2021–22 (inflation surge),All FRED-MD + GT categories | LassoCV,25,0.5164327424343571,0.44737627965920873
+2023+ (disinflation),All FRED-MD + GT categories | LassoCV,10,0.21052019797732918,0.15216113584587015
+2020 (pandemic shock),All FRED-MD + GT categories | ElasticNetCV,12,0.36078628580678707,0.26804952670147736
+2021–22 (inflation surge),All FRED-MD + GT categories | ElasticNetCV,25,0.5133296132398251,0.4446930346169519
+2023+ (disinflation),All FRED-MD + GT categories | ElasticNetCV,10,0.2083474918822336,0.15000539681734806
+2020 (pandemic shock),All FRED-MD + GT categories | RandomForest,12,0.34216832170964356,0.25229317246201305
+2021–22 (inflation surge),All FRED-MD + GT categories | RandomForest,25,0.5166450372235958,0.44476789061454125
+2023+ (disinflation),All FRED-MD + GT categories | RandomForest,10,0.18698792853793675,0.14020632265811686
+2020 (pandemic shock),All FRED-MD + GT categories | GradientBoosting,12,0.32706676401283485,0.2336544147742892
+2021–22 (inflation surge),All FRED-MD + GT categories | GradientBoosting,25,0.5241485870952318,0.4337260845604505
+2023+ (disinflation),All FRED-MD + GT categories | GradientBoosting,10,0.16388993042107064,0.11824034421215815
+2020 (pandemic shock),All FRED-MD + GT categories | XGBoost,12,0.328121107918064,0.23656964123390534
+2021–22 (inflation surge),All FRED-MD + GT categories | XGBoost,25,0.5407421485145052,0.4623436194227152
+2023+ (disinflation),All FRED-MD + GT categories | XGBoost,10,0.18905562163277648,0.13820496410438138
+2020 (pandemic shock),All FRED-MD + GT PCA | RidgeCV,12,0.7403199304513708,0.4417376456397011
+2021–22 (inflation surge),All FRED-MD + GT PCA | RidgeCV,25,0.4751764866650072,0.40450511517695054
+2023+ (disinflation),All FRED-MD + GT PCA | RidgeCV,10,0.1574082390235661,0.13613868973449547
+2020 (pandemic shock),All FRED-MD + GT PCA | LassoCV,12,0.3747988041895903,0.28185857083570837
+2021–22 (inflation surge),All FRED-MD + GT PCA | LassoCV,25,0.5164327424343571,0.44737627965920873
+2023+ (disinflation),All FRED-MD + GT PCA | LassoCV,10,0.21052019797732918,0.15216113584587015
+2020 (pandemic shock),All FRED-MD + GT PCA | ElasticNetCV,12,0.3747988041895903,0.28185857083570837
+2021–22 (inflation surge),All FRED-MD + GT PCA | ElasticNetCV,25,0.5164327424343571,0.44737627965920873
+2023+ (disinflation),All FRED-MD + GT PCA | ElasticNetCV,10,0.21052019797732918,0.15216113584587015
+2020 (pandemic shock),All FRED-MD + GT PCA | RandomForest,12,0.34287019685846204,0.25039765666065544
+2021–22 (inflation surge),All FRED-MD + GT PCA | RandomForest,25,0.5152283368279449,0.44511228900596783
+2023+ (disinflation),All FRED-MD + GT PCA | RandomForest,10,0.18939828652728521,0.1421871521199449
+2020 (pandemic shock),All FRED-MD + GT PCA | GradientBoosting,12,0.3112223000983866,0.21695661332293972
+2021–22 (inflation surge),All FRED-MD + GT PCA | GradientBoosting,25,0.5334232675462011,0.43957686118396394
+2023+ (disinflation),All FRED-MD + GT PCA | GradientBoosting,10,0.1613949161531989,0.11995902885832263
+2020 (pandemic shock),All FRED-MD + GT PCA | XGBoost,12,0.31249209020603363,0.22754401125993962
+2021–22 (inflation surge),All FRED-MD + GT PCA | XGBoost,25,0.5402519851775394,0.45757923218766977
+2023+ (disinflation),All FRED-MD + GT PCA | XGBoost,10,0.18546960659595157,0.1428616963328274
+2020 (pandemic shock),All FRED-MD + GT keywords | RidgeCV,12,0.5562904643729638,0.3653319396086534
+2021–22 (inflation surge),All FRED-MD + GT keywords | RidgeCV,25,0.48406198634957914,0.4142024050463264
+2023+ (disinflation),All FRED-MD + GT keywords | RidgeCV,10,0.16464101164735576,0.14150873704407185
+2020 (pandemic shock),All FRED-MD + GT keywords | LassoCV,12,0.30714944367339886,0.2133267524601853
+2021–22 (inflation surge),All FRED-MD + GT keywords | LassoCV,25,0.4976850466688828,0.4314252694917676
+2023+ (disinflation),All FRED-MD + GT keywords | LassoCV,10,0.19803601932481726,0.14107909764483192
+2020 (pandemic shock),All FRED-MD + GT keywords | ElasticNetCV,12,0.3747988041895903,0.28185857083570837
+2021–22 (inflation surge),All FRED-MD + GT keywords | ElasticNetCV,25,0.5164327424343571,0.44737627965920873
+2023+ (disinflation),All FRED-MD + GT keywords | ElasticNetCV,10,0.21052019797732918,0.15216113584587015
+2020 (pandemic shock),All FRED-MD + GT keywords | RandomForest,12,0.34793939923065287,0.2574684669231712
+2021–22 (inflation surge),All FRED-MD + GT keywords | RandomForest,25,0.5149979580054127,0.4437450439266664
+2023+ (disinflation),All FRED-MD + GT keywords | RandomForest,10,0.1880140631286693,0.14027312461679217
+2020 (pandemic shock),All FRED-MD + GT keywords | GradientBoosting,12,0.333499277460801,0.2371646944003495
+2021–22 (inflation surge),All FRED-MD + GT keywords | GradientBoosting,25,0.5376993757436375,0.44909410228089214
+2023+ (disinflation),All FRED-MD + GT keywords | GradientBoosting,10,0.1677968864074113,0.11689472063743145
+2020 (pandemic shock),All FRED-MD + GT keywords | XGBoost,12,0.3211856272435624,0.23798960263268784
+2021–22 (inflation surge),All FRED-MD + GT keywords | XGBoost,25,0.5387310414165877,0.4618529691907652
+2023+ (disinflation),All FRED-MD + GT keywords | XGBoost,10,0.19910679672046172,0.15054031810736673

@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# OS/editor noise
+.DS_Store
+__MACOSX/
+*.swp
+
+# Ad hoc reruns/scratch output
+outputs*/
+*_py/
+data/interim/
+data/cache/
+
+# Keep curated reports/results and reports/figures tracked.

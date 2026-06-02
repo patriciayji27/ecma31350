@@ -1,0 +1,7 @@
+raw_variable,transformed_feature,fred_md_transform_code
+DPCERA3M086SBEA,fred_DPCERA3M086SBEA,5
+UNRATE,fred_UNRATE,2
+INDPRO,fred_INDPRO,5
+FEDFUNDS,fred_FEDFUNDS,2
+OILPRICEx,fred_OILPRICEx,6
+HOUST,fred_HOUST,4
